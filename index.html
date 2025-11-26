@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BoJack: Spiraling Out</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <div id="ui-overlay">
+            <div id="title-screen" class="screen active">
+                <h1>BoJack: Spiraling Out</h1>
+                <p>Click anywhere to begin</p>
+            </div>
+            <div id="dialogue-box" class="hidden">
+                <p id="dialogue-text"></p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Load the main game file -->
+    <script src="game.js"></script>
+</body>
+</html>

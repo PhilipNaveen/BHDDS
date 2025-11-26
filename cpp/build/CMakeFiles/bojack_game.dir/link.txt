@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/bojack_game.dir/src/main.cpp.o CMakeFiles/bojack_game.dir/src/Game.cpp.o CMakeFiles/bojack_game.dir/src/AssetManager.cpp.o CMakeFiles/bojack_game.dir/src/Renderer.cpp.o CMakeFiles/bojack_game.dir/src/InputHandler.cpp.o -o bojack_game  -lSDL2 -lSDL2_image -lSDL2 -lSDL2_ttf -lSDL2 -lm -lSDL2_image -lSDL2_ttf -lm 
